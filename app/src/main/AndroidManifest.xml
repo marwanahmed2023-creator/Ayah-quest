@@ -4,7 +4,7 @@
     <application
         android:theme="@android:style/Theme.Material.Light.NoActionBar"
         android:label="Ayah Quest"
-        android:icon="@drawable/ayah_quest_icon"
+        android:icon="@drawable/ayah_quest_mark"
         android:roundIcon="@drawable/ayah_quest_icon"
         android:usesCleartextTraffic="false">
         <activity android:name=".MainActivity" android:exported="true">
