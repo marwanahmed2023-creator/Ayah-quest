@@ -21,9 +21,11 @@ select{width:100%;background:#f3f0e7;color:#17211e}
 select[multiple]{min-height:150px;padding:8px}
 .status,.details{text-align:center;color:#b7c6bd;font-size:13px;min-height:24px}
 .arabic{font-family:"AyahNaskh",serif;font-size:32px;line-height:2.15;text-align:center;direction:rtl;unicode-bidi:plaintext;padding:28px 8px;min-height:190px;color:#fff;font-weight:400;font-kerning:normal;font-feature-settings:"kern","liga","calt","rlig"}
-.controls{display:flex;gap:8px;flex-wrap:wrap}
-.controls button{flex:1}
-button:disabled{opacity:.35}
+.controls{display:flex;gap:8px;align-items:stretch}
+.controls button{flex:1;min-width:0}
+.controls .icon-button{flex:0 0 52px;padding:10px;display:grid;place-items:center;background:#d8b66a;color:#17211e}
+.icon-button svg{width:25px;height:25px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+button:disabled{opacity:.35;cursor:default}
 footer{text-align:center;color:#87958d;font-size:11px;padding:10px}
 a{color:#d8b66a}
-@media(max-width:420px){.app{padding:12px}.hero{min-height:170px}.brand{font-size:22px}.panel,.challenge{padding:15px}.arabic{font-size:29px;padding:24px 4px}}
+@media(max-width:420px){.app{padding:12px}.hero{min-height:170px}.brand{font-size:22px}.panel,.challenge{padding:15px}.arabic{font-size:29px;padding:24px 4px}.controls{gap:6px}.controls button{padding:12px 9px;font-size:14px}.controls .icon-button{flex-basis:46px;padding:8px}}
