@@ -10,7 +10,7 @@
 <body>
 <main class="app">
 <header class="hero">
-<img class="hero-art" src="ayah-quest-art.svg" alt="Golden crescent, mosque and open Quran">
+<img class="hero-art" src="ayah-quest-art.svg" alt="Ayah Quest artwork">
 <div class="hero-copy"><div class="brand">۞ AYAH QUEST</div><div class="tag">QURAN MEMORIZATION CHALLENGE</div></div>
 </header>
 <section class="panel">
@@ -25,7 +25,14 @@
 <div id="status" class="status">Choose a mode and start.</div>
 <div id="arabic" class="arabic" lang="ar" dir="rtl">بِسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ</div>
 <div id="details" class="details"></div>
-<div class="controls"><button id="reveal" disabled>Reveal</button><button id="next" disabled>Next ayah</button><button id="play" hidden>Play</button><button id="pause" hidden>Pause</button></div>
+<div class="controls">
+<button id="reveal" disabled>Reveal</button>
+<button id="next" disabled>Next ayah</button>
+<button id="refresh" class="icon-button" aria-label="Pick another random ayah" title="Pick another random ayah" disabled>
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 7v5h-5M4.8 9A7 7 0 0 1 17 6.5L20 12M4 17v-5h5m6.2 3A7 7 0 0 1 7 17.5L4 12"/></svg>
+</button>
+<button id="play" hidden>Play</button><button id="pause" hidden>Pause</button>
+</div>
 </section>
 <footer>Arabic Quran text: Tanzil Project, Uthmani v1.1. <a href="https://tanzil.net" target="_blank">tanzil.net</a></footer>
 </main>
