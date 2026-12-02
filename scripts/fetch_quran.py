@@ -11,7 +11,7 @@ source = payload['data']
 surahs = []
 ayahs = []
 for s in source['surahs']:
-    surahs.append({'number': s['number'], 'name': s['name'], 'englishName': s.get('englishName',''), 'ayahCount': s['numberOfAyahs']})
+    surahs.append({'number': s['number'], 'name': s['name'], 'englishName': s.get('englishName',''), 'ayahCount': len(s['ayahs'])})
     for a in s['ayahs']:
         ayahs.append({'surah': s['number'], 'ayah': a['numberInSurah'], 'juz': a['juz'], 'text': a['text'], 'surahName': s['name']})
 if len(ayahs) != 6236:
