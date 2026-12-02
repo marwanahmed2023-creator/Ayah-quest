@@ -9,3 +9,5 @@ $('reveal').onclick=()=>{if(!current)return;revealed=true;$('details').textConte
 function audioUrl(v){return `https://everyayah.com/data/${$('reciter').value}/${String(v.surah).padStart(3,'0')}${String(v.ayah).padStart(3,'0')}.mp3`}
 function playCurrent(){if(!sequence.length)return;let v=sequence[seqIndex];player.src=audioUrl(v);player.play().catch(()=>{$('status').textContent='Could not stream audio. Check Wi-Fi.'});player.onended=()=>{seqIndex++;if(seqIndex<sequence.length){$('status').textContent=`Playing ayah ${seqIndex+1} of ${sequence.length}`;playCurrent()}else{$('status').textContent='Paused. Reveal to see where the recitation started.';player.pause();$('reveal').disabled=false}}}
 $('play').onclick=()=>{if(player.src)player.play();else if(sequence.length)playCurrent()};$('pause').onclick=()=>player.pause();
+// Load the bundled Quran immediately so the sura selector is populated before Start is pressed.
+loadData().catch(err=>console.error('Initial Quran load failed:',err));
