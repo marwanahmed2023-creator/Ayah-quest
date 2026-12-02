@@ -27,7 +27,17 @@ class MainActivity : Activity() {
     }
 
     inner class NativeBridge {
-        @JavascriptInterface fun isWifiConnected(): Boolean {
+        @JavascriptInterface
+        fun getQuranData(): String {
+            return try {
+                assets.open("quran-data.json").bufferedReader(Charsets.UTF_8).use { it.readText() }
+            } catch (e: Exception) {
+                ""
+            }
+        }
+
+        @JavascriptInterface
+        fun isWifiConnected(): Boolean {
             val cm = getSystemService(CONNECTIVITY_SERVICE) as ConnectivityManager
             val network = cm.activeNetwork ?: return false
             val caps = cm.getNetworkCapabilities(network) ?: return false
