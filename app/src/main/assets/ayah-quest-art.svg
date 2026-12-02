@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 360" role="img" aria-label="Golden crescent above an illuminated mosque and open Quran">
+ <defs>
+  <linearGradient id="night" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#183b36"/><stop offset="1" stop-color="#091b1a"/></linearGradient>
+  <linearGradient id="gold" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#fff0b0"/><stop offset=".55" stop-color="#d9ad56"/><stop offset="1" stop-color="#9c7130"/></linearGradient>
+  <radialGradient id="glow"><stop stop-color="#e5bd68" stop-opacity=".38"/><stop offset="1" stop-color="#e5bd68" stop-opacity="0"/></radialGradient>
+ </defs>
+ <rect width="720" height="360" rx="28" fill="url(#night)"/>
+ <circle cx="360" cy="145" r="175" fill="url(#glow)"/>
+ <g fill="#f4d98e" opacity=".85"><circle cx="95" cy="62" r="2"/><circle cx="160" cy="112" r="1.7"/><circle cx="555" cy="66" r="2"/><circle cx="625" cy="125" r="1.5"/><circle cx="480" cy="35" r="1.3"/><circle cx="250" cy="42" r="1.4"/></g>
+ <path d="M387 39a58 58 0 1 0 58 76 48 48 0 1 1-58-76Z" fill="url(#gold)"/>
+ <path d="M360 144 369 165 392 168 375 183 380 206 360 194 340 206 345 183 328 168 351 165Z" fill="#f5d88d" opacity=".8"/>
+ <g fill="#d5ad60" stroke="#f1d48b" stroke-width="2">
+  <path d="M78 278V205h20v-29h14v29h20v73ZM150 278V193h18v-30h14v30h18v85ZM510 278V193h18v-30h14v30h18v85ZM590 278V205h20v-29h14v29h20v73Z"/>
+  <path d="M200 278v-56q0-65 70-65t70 65v56ZM380 278v-56q0-65 70-65t70 65v56Z"/>
+  <path d="M264 159q6-37 6-48 0 11 6 48M444 159q6-37 6-48 0 11 6 48" fill="none"/>
+ </g>
+ <g fill="#102522"><path d="M220 278v-54q0-47 50-47t50 47v54ZM400 278v-54q0-47 50-47t50 47v54Z"/></g>
+ <path d="M0 280q180-25 360 0t360 0v80H0Z" fill="#0b211f"/>
+ <g transform="translate(360 270)">
+  <path d="M-105 9q50-38 105-7 55-31 105 7v53q-50-37-105-7-55-30-105 7Z" fill="#f4e8c9" stroke="#cda95f" stroke-width="4"/>
+  <path d="M0 2v52M-91 16q38-20 78 0M-91 29q38-20 78 0M13 16q40-20 78 0M13 29q40-20 78 0" fill="none" stroke="#b38b49" stroke-width="2" opacity=".8"/>
+  <path d="M-105 9q50-38 105-7 55-31 105 7" fill="none" stroke="#fff2c8" stroke-width="3"/>
+ </g>
+ </svg>
