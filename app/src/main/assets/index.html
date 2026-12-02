@@ -1,1 +1,34 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no"><title>Ayah Quest</title><link rel="stylesheet" href="style.css"></head><body><main class="app"><header><div class="brand">۞ AYAH QUEST</div><div class="tag">QURAN MEMORIZATION CHALLENGE</div></header><section class="panel"><div class="tabs"><button id="textTab" class="active">Text</button><button id="readerTab">Reader</button></div><label>Selection</label><div class="selectrow"><select id="scope"><option value="all">Entire Quran</option><option value="sura">سورة</option><option value="juz">جزء</option></select><select id="number" hidden></select></div><label id="reciterLabel" hidden>Reciter</label><select id="reciter" hidden><option value="Alafasy_128kbps">Mishary Alafasy — مشاري العفاسي</option><option value="MaherAlMuaiqly128kbps">Maher Al-Muaiqly — ماهر المعيقلي</option></select><button id="start" class="primary">Start challenge</button></section><section class="challenge"><div id="status" class="status">Choose a mode and start.</div><div id="arabic" class="arabic">بِسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ</div><div id="details" class="details"></div><div class="controls"><button id="reveal" disabled>Reveal</button><button id="next" disabled>Next ayah</button><button id="play" hidden>Play</button><button id="pause" hidden>Pause</button></div></section><footer>Arabic Quran text: Tanzil Project, Uthmani v1.1. <a href="https://tanzil.net" target="_blank">tanzil.net</a></footer></main><script src="app.js"></script></body></html>
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no">
+<meta name="theme-color" content="#101a19">
+<title>Ayah Quest</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main class="app">
+<header class="hero">
+<img class="hero-art" src="ayah-quest-art.svg" alt="Golden crescent, mosque and open Quran">
+<div class="hero-copy"><div class="brand">۞ AYAH QUEST</div><div class="tag">QURAN MEMORIZATION CHALLENGE</div></div>
+</header>
+<section class="panel">
+<div class="tabs"><button id="textTab" class="active">Text</button><button id="readerTab">Reader</button></div>
+<label>Selection</label>
+<div class="selectrow"><select id="scope"><option value="all">Entire Quran</option><option value="sura">سورة</option><option value="juz">جزء</option></select><select id="number" hidden></select></div>
+<label id="reciterLabel" hidden>Reciter</label>
+<select id="reciter" hidden><option value="Alafasy_128kbps">Mishary Alafasy — مشاري العفاسي</option><option value="MaherAlMuaiqly128kbps">Maher Al-Muaiqly — ماهر المعيقلي</option></select>
+<button id="start" class="primary">Start challenge</button>
+</section>
+<section class="challenge">
+<div id="status" class="status">Choose a mode and start.</div>
+<div id="arabic" class="arabic" lang="ar" dir="rtl">بِسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ</div>
+<div id="details" class="details"></div>
+<div class="controls"><button id="reveal" disabled>Reveal</button><button id="next" disabled>Next ayah</button><button id="play" hidden>Play</button><button id="pause" hidden>Pause</button></div>
+</section>
+<footer>Arabic Quran text: Tanzil Project, Uthmani v1.1. <a href="https://tanzil.net" target="_blank">tanzil.net</a></footer>
+</main>
+<script src="app.js"></script>
+</body>
+</html>
