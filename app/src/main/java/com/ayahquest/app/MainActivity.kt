@@ -17,6 +17,9 @@ class MainActivity : Activity() {
         val web = WebView(this)
         web.settings.javaScriptEnabled = true
         web.settings.domStorageEnabled = true
+        // Reader mode starts after Quran data is loaded asynchronously.
+        // Allow WebView audio playback without requiring a second tap.
+        web.settings.mediaPlaybackRequiresUserGesture = false
         web.settings.allowFileAccess = true
         web.settings.allowFileAccessFromFileURLs = true
         web.webViewClient = WebViewClient()
