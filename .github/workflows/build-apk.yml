@@ -14,6 +14,12 @@ jobs:
         with: { python-version: '3.x' }
       - name: Download verified Quran text for offline use
         run: python scripts/fetch_quran.py
+      - name: Bundle Noto Naskh Arabic font for complete Quran glyph coverage
+        run: |
+          mkdir -p app/src/main/assets
+          curl -fL --retry 3 "https://raw.githubusercontent.com/frappe/fonts/master/usr_share_fonts/noto/NotoNaskhArabic-Regular.ttf" -o app/src/main/assets/NotoNaskhArabic-Regular.ttf
+          test -s app/src/main/assets/NotoNaskhArabic-Regular.ttf
+          curl -fL --retry 3 "https://raw.githubusercontent.com/google/fonts/main/ofl/notonaskharabic/OFL.txt" -o app/src/main/assets/OFL-NotoNaskhArabic.txt
       - uses: actions/setup-java@v4
         with:
           distribution: temurin
